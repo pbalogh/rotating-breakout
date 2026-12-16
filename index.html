@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#080d1a" />
+    <meta
+      name="description"
+      content="A neon breakout game in a world that never stops turning."
+    />
+    <title>Rotating Breakout</title>
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="topbar">
+        <a class="wordmark" href="./" aria-label="Rotating Breakout home">
+          <span class="wordmark-icon" aria-hidden="true">◈</span>
+          <span>ORBITAL<span class="wordmark-light"> / BREAKOUT</span></span>
+        </a>
+        <div class="topbar-tag"><span class="status-dot"></span> SYSTEM ONLINE</div>
+      </header>
+
+      <section class="game-layout" aria-label="Rotating Breakout game">
+        <div class="game-heading">
+          <div>
+            <p class="eyebrow">A CLASSIC, REORIENTED</p>
+            <h1>Keep your <span> bearings.</span></h1>
+          </div>
+          <p class="heading-note">The board turns. Your instincts adapt.</p>
+        </div>
+
+        <div class="game-frame">
+          <div class="game-hud">
+            <div class="hud-stat">
+              <span class="hud-label">SCORE</span>
+              <span class="hud-value" id="score">00000</span>
+            </div>
+            <div class="hud-stat hud-center">
+              <span class="hud-label">SECTOR</span>
+              <span class="hud-value" id="sector">01 <span class="sector-divider">/</span> 01</span>
+            </div>
+            <div class="hud-stat hud-right">
+              <span class="hud-label">LIVES</span>
+              <span class="lives" id="lives" aria-label="3 lives">● ● ●</span>
+            </div>
+          </div>
+
+          <div class="scene-wrap" id="scene-wrap">
+            <div class="canvas-host" id="canvas-host"></div>
+            <div class="scene-vignette" aria-hidden="true"></div>
+            <div class="game-overlay" id="game-overlay">
+              <div class="overlay-card">
+                <p class="eyebrow" id="overlay-eyebrow">READY PLAYER ONE</p>
+                <h2 id="overlay-title">Break the orbit.</h2>
+                <p class="overlay-copy" id="overlay-copy">
+                  Clear every block while the whole world slowly turns beneath you.
+                </p>
+                <button class="play-button" id="play-button" type="button">
+                  <span id="button-label">START GAME</span><span aria-hidden="true">↗</span>
+                </button>
+                <p class="overlay-hint">OR PRESS <kbd>SPACE</kbd> TO LAUNCH</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="game-footer">
+            <div class="control-hint">
+              <span class="key-pair"><kbd>←</kbd><kbd>→</kbd></span>
+              <span>MOVE PADDLE</span>
+            </div>
+            <div class="rotation-hint"><span class="rotation-icon">↻</span> WORLD ROTATION <strong>ACTIVE</strong></div>
+            <button class="sound-button" id="sound-button" type="button" aria-pressed="false">
+              <span aria-hidden="true">◖</span> SOUND OFF
+            </button>
+          </div>
+        </div>
+        <p class="mobile-hint">Drag anywhere on the board to move your paddle.</p>
+      </section>
+
+      <footer class="page-footer">
+        <span>NO GRAVITY. NO STILLNESS. JUST YOU.</span>
+        <span>ROTATION SPEED <strong>0.08 RAD/S</strong></span>
+      </footer>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
